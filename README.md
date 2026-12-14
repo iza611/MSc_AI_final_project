@@ -1,4 +1,4 @@
-Detecting the hand gesture of the target person among a group of people. This was a working repository for preparing the datasets, training all the ML models and putting it all together into the 'Person-Tailored Gesture Classification' program. This was then packed into an easily downloadable 'program.tar.gz' file. 
+Detecting the hand gesture of the target person among a group of people. This was a working repository for preparing the datasets, training all the ML models and putting it all together into the 'Person-Tailored Gesture Classification' program. This was then packed into an easily downloadable 'program.tar.gz' file. For the purpose of this project, a novel SIGGI dataset was created. 
 
 <img width="604" height="307" alt="image" src="https://github.com/user-attachments/assets/23b6ebe5-242d-4e22-a428-3a4fd866986b" />
 
