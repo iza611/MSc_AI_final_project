@@ -1,5 +1,9 @@
 Detecting the hand gesture of the target person among a group of people. This was a working repository for preparing the datasets, training all the ML models and putting it all together into the 'Person-Tailored Gesture Classification' program. This was then packed into an easily downloadable 'program.tar.gz' file. 
 
+<img width="604" height="307" alt="image" src="https://github.com/user-attachments/assets/23b6ebe5-242d-4e22-a428-3a4fd866986b" />
+
+<img width="516" height="388" alt="image" src="https://github.com/user-attachments/assets/d9552309-5518-4b43-a558-6883ce1e46b9" />
+
 Some of the code used in this project was adapted from https://github.com/WongKinYiu/yolov7. 
 
 # Repository content:
